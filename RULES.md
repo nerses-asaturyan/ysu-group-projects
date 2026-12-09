@@ -56,6 +56,7 @@ Fill in every part of the `README.md` in your folder:
 ### 5. The presentation on 15 January
 
 - 10 minutes, then about 5 minutes of questions.
+- Your slides go in your team's folder as one PDF file named `slides.pdf`, by the same deadline as the code.
 - A live demo on the test network. Keep some test ETH for it.
 - Every member presents a part.
 - The lecturer may ask any member about any part of the project, the code included. The questions at the end of your brief are only examples: expect other questions too.
@@ -90,7 +91,7 @@ This plan is not marked. It is only a pace that works.
 2. Make the contract work in Remix. Then deploy it on Sepolia and verify it.
 3. Build the page.
 4. Make the 10 transactions and write README.
-5. Practise the demo, start to end, at least once.
+5. Make the slides, put them in your folder as `slides.pdf`, and practise the demo, start to end, at least once.
 
 ## Tools
 
