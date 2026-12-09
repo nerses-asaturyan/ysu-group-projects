@@ -19,14 +19,6 @@ Build an HTLC and use it for real swaps between two test networks: Sepolia and B
 - One full swap done for real: both locks and both claims, with links in README.
 - One swap that ends with both sides taking their money back, with links in README.
 
-## The attack part
-
-The two time limits must be different. Show why on the test networks, using short limits of a few minutes:
-
-1. Set up a swap where the second lock has a time limit equal to or longer than the first.
-2. Show how the person who knows the secret can take both sides' money, while the other person ends up with nothing.
-3. Fix the rule in your page so it refuses unsafe time limits, and explain the rule in README.
-
 ## Extra for a team of 4
 
 An offer board: one user posts "I give X tokens on Sepolia for Y tokens on Base Sepolia", another user accepts it, and the page guides both of them through the swap step by step.

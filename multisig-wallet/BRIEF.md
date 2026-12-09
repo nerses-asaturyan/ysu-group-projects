@@ -23,12 +23,6 @@ Build your own multisig wallet and use it next to a real Safe.
 - An event for every step, so the page and Etherscan show the full history.
 - The page: the list of proposals with their status, buttons to approve, take back and execute, and for each proposal what it will really do, in plain words: who gets what, and which function it calls.
 
-## The attack part
-
-1. Make a real Safe on Sepolia with the same 3 owners. Send one transaction through it. Compare it with your wallet: what the Safe does differently and why.
-2. Propose something dangerous on your own wallet, for example sending all the tokens to a stranger, with a harmless-sounding description. Show what your page tells the owners about it before they approve.
-3. Explain, step by step, what the Bybit owners saw and what they really signed.
-
 ## Extra for a team of 4
 
 Owners can be added or removed and the threshold changed, but only by a proposal that the wallet itself approves and executes.

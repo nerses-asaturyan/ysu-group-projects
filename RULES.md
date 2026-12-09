@@ -50,7 +50,6 @@ Fill in every part of the `README.md` in your folder:
 
 - what your system does, in plain words, with one diagram;
 - how it differs from the real protocol named in your brief;
-- the attack part of your brief: what you did, with Etherscan links, and what you changed;
 - who did what;
 - what AI did for you, and what you checked yourselves.
 
@@ -66,7 +65,7 @@ Fill in every part of the `README.md` in your folder:
 | Part | Points | For whom | What we look at |
 |---|---|---|---|
 | Working product | 3 | the whole team | contract verified (1), every "Must have" works in the live demo (1), the page works (1) |
-| Explanation | 2 | the whole team | README explains how it works and compares it with the real protocol (1), the attack part is shown with real transactions (1) |
+| Explanation | 2 | the whole team | README explains how it works, with a diagram (1), and compares it with the real protocol (1) |
 | Your answers | 3 | each student | your answers on 15 January to questions about any part of the project |
 | Your own work | 1 | each student | your own commits in your team's folder and your line in "Who did what" |
 
@@ -90,7 +89,7 @@ This plan is not marked. It is only a pace that works.
 1. Read your brief. Study the real protocol on Etherscan. Draw how your system works.
 2. Make the contract work in Remix. Then deploy it on Sepolia and verify it.
 3. Build the page.
-4. Do the attack part, make the 10 transactions, write README.
+4. Make the 10 transactions and write README.
 5. Practise the demo, start to end, at least once.
 
 ## Tools

@@ -21,11 +21,6 @@ Build the pool without the zero-knowledge part, to see exactly what zero-knowled
 - Events for every deposit and withdrawal.
 - The page: make a note and deposit; paste a note and a recipient and withdraw; show the pool's deposits.
 
-## The attack part
-
-1. **No privacy.** Show on Etherscan how anyone can link your withdrawal to your deposit. Then look at one real Tornado Cash withdrawal and list what it shows and what it hides.
-2. **Copying the note.** Build a one-step version first, where the note is shown in one transaction. Show on Etherscan that the transaction's input data contains the whole note. Explain how someone who sees it while it waits in the mempool can send the same note with their own address first. Then explain how your two-step withdrawal stops this.
-
 ## Extra for a team of 4
 
 A relayer: someone else sends the withdrawal for you and takes a small fee, so your new address needs no ETH for gas. The relayer must not be able to change the recipient or the fee.

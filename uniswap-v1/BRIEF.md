@@ -22,16 +22,6 @@ Rebuild one V1 pool in Solidity, for ETH and your own test token.
 
 The real V1 also had a factory and token-to-token swaps through ETH. You do not need them.
 
-## The attack part
-
-Show a sandwich attack on your own pool, as three transactions in this order:
-
-1. The attacker buys tokens.
-2. The victim buys tokens, with no smallest amount set, so they get a worse price.
-3. The attacker sells the tokens and makes a profit.
-
-Give the numbers for each step. Then repeat step 2 with a smallest amount set, and show that the victim's swap now fails instead of losing money.
-
 ## Extra for a team of 4
 
 A factory contract that creates one pool for any token, as the real V1 did.

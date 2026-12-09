@@ -20,8 +20,6 @@
 
 ## Compared with the real protocol
 
-## The attack part
-
 ## Transactions
 
 | What | Wallet | Etherscan link |

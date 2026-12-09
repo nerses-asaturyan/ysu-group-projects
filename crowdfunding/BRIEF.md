@@ -20,16 +20,6 @@ Build a crowdfunding contract that protects the people who give money.
 - Refunds are claimed by each backer. The contract never sends refunds to everyone in a loop.
 - The page: a list of campaigns with progress bars, and buttons to back, vote, and claim a refund.
 
-## The attack part
-
-Show why refunds must be claimed one by one, and not sent in a loop:
-
-1. Write a small backer contract that refuses to receive ETH.
-2. Deploy a loop version of the refund, back it from your bad contract, and show that nobody gets a refund.
-3. Show that in your real contract the same bad backer blocks nobody.
-
-Then explain what ConstitutionDAO's donors paid to get their money back.
-
 ## Extra for a team of 4
 
 A supporter badge: every backer who gives at least a set amount gets an NFT for that campaign.
