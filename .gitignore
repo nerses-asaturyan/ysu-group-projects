@@ -1,0 +1,14 @@
+# Keys and secrets: never commit these
+.env
+.env.*
+*.key
+*.pem
+secrets/
+
+# Tools
+node_modules/
+artifacts/
+cache/
+out/
+broadcast/
+.DS_Store
