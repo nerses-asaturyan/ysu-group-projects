@@ -1,6 +1,6 @@
-# Group projects
+# Group projects, 2026–2027
 
-Blockchain course, Yerevan State University. Presentations: Friday 15 January 2027.
+Blockchain course, Yerevan State University, academic year 2026–2027. Presentations: Friday 15 January 2027.
 
 Read [RULES.md](RULES.md) first.
 

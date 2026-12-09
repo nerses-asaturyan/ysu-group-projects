@@ -1,4 +1,4 @@
-# Group project: rules
+# Group project 2026–2027: rules
 
 ## In short
 
