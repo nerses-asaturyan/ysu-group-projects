@@ -10,9 +10,9 @@
 
 ## How to start
 
-1. Form your team. One member posts in the class chat the full name and the GitHub username of every member.
+1. Form your team. One member posts in the class chat the full name of every member, and the GitHub username of each member who will write code. Every team needs at least one.
 2. All teams decide together, at random, which team takes which topic, and post the result in the class chat. If you cannot agree, the lecturer shuffles the topics in class.
-3. Accept the invitation to this repository. It comes to the email of your GitHub account.
+3. Members with a GitHub username get an invitation to this repository by email and accept it. They share the brief and these rules with the rest of the team.
 4. Read the `BRIEF.md` in your topic's folder, then read this file to the end.
 
 ## Working in one repository
@@ -68,7 +68,7 @@ Fill in every part of the `README.md` in your folder:
 | Working product | 3 | the whole team | contract verified (1), every "Must have" works in the live demo (1), the page works (1) |
 | Explanation | 2 | the whole team | README explains how it works, with a diagram (1), and compares it with the real protocol (1) |
 | Your answers | 3 | each student | your answers on 15 January to questions about any part of the project, not only the ones in your brief |
-| Your own work | 1 | each student | your own commits in your team's folder and your line in "Who did what" |
+| Your own work | 1 | each student | your line in "Who did what", and your own commits in your team's folder if you write code |
 
 - The team of 4 also builds the "Extra for a team of 4" in its brief. Without it, the working product gets at most 2 points.
 - Each project is marked against the list in its own brief, not against the other topics.
@@ -79,7 +79,7 @@ Fill in every part of the `README.md` in your folder:
 - **Use a new wallet** for this project. Never share a seed phrase or a private key, not even with your team.
 - **Never put a key in the repository.** Keep keys in a `.env` file. `.env` is in `.gitignore`, so git ignores it.
 - **AI is allowed and expected** (Claude, Copilot or others). You must understand and be able to explain everything you hand in. "The AI wrote it" is not an answer on 15 January.
-- **Everyone commits their own work** from their own GitHub account.
+- **Members who write code commit their own work** from their own GitHub account.
 - **We mark the repository as it is at 23:59 on Thursday 14 January 2027.**
 - Copying another team's work is not allowed.
 
