@@ -58,7 +58,7 @@ Fill in every part of the `README.md` in your folder:
 - 10 minutes, then about 5 minutes of questions.
 - A live demo on the test network. Keep some test ETH for it.
 - Every member presents a part.
-- The lecturer may ask any member about any part of the project, the code included.
+- The lecturer may ask any member about any part of the project, the code included. The questions at the end of your brief are only examples: expect other questions too.
 
 ## Marking: 9 points
 
@@ -66,7 +66,7 @@ Fill in every part of the `README.md` in your folder:
 |---|---|---|---|
 | Working product | 3 | the whole team | contract verified (1), every "Must have" works in the live demo (1), the page works (1) |
 | Explanation | 2 | the whole team | README explains how it works, with a diagram (1), and compares it with the real protocol (1) |
-| Your answers | 3 | each student | your answers on 15 January to questions about any part of the project |
+| Your answers | 3 | each student | your answers on 15 January to questions about any part of the project, not only the ones in your brief |
 | Your own work | 1 | each student | your own commits in your team's folder and your line in "Who did what" |
 
 - The team of 4 also builds the "Extra for a team of 4" in its brief. Without it, the working product gets at most 2 points.

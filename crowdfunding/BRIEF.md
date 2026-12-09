@@ -26,6 +26,8 @@ A supporter badge: every backer who gives at least a set amount gets an NFT for 
 
 ## Questions you must be able to answer
 
+These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.
+
 - What stops an owner from taking the money and running?
 - Why do backers claim refunds themselves?
 - A backer with most of the money can decide the vote alone. Is that fair, and what could you change?

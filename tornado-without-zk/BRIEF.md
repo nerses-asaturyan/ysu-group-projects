@@ -27,6 +27,8 @@ A relayer: someone else sends the withdrawal for you and takes a small fee, so y
 
 ## Questions you must be able to answer
 
+These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.
+
 - What exactly does zero-knowledge add to your pool?
 - Why does every deposit have the same size?
 - How does the nullifier hash stop a second withdrawal?

@@ -28,6 +28,8 @@ A factory contract that creates one pool for any token, as the real V1 did.
 
 ## Questions you must be able to answer
 
+These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.
+
 - Why does the price move when someone trades?
 - Where does the 0.3% fee go, and how does a liquidity provider get it?
 - What happens to a liquidity provider when the price of the token doubles?

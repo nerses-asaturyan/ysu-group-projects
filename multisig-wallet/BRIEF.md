@@ -29,6 +29,8 @@ Owners can be added or removed and the threshold changed, but only by a proposal
 
 ## Questions you must be able to answer
 
+These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.
+
 - Why 2 out of 3, and not 1 out of 1 or 3 out of 3?
 - How does a Safe collect approvals, compared with your wallet?
 - What did the Bybit owners see, and what did they sign?

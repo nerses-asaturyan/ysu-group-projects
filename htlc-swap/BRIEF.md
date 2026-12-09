@@ -25,6 +25,8 @@ An offer board: one user posts "I give X tokens on Sepolia for Y tokens on Base 
 
 ## Questions you must be able to answer
 
+These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.
+
 - Why must the first lock wait longer than the second one?
 - How does the second person learn the secret?
 - What does an HTLC swap give you that a bridge does not, and what can a bridge do that an HTLC cannot?
