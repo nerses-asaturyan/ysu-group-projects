@@ -9,7 +9,7 @@ Read [RULES.md](RULES.md) first.
 | Folder | Topic | Team |
 |---|---|---|
 | [uniswap-v1](uniswap-v1/BRIEF.md) | Uniswap V1 | |
-| [multisig-wallet](multisig-wallet/BRIEF.md) | Multisig wallet | |
-| [htlc-swap](htlc-swap/BRIEF.md) | Cross-chain swap with HTLC | |
+| [multisig-wallet](multisig-wallet/BRIEF.md) | Multisig wallet | Anahit Mamijanyan, Julieta Tarkhanyan, Emma Danielyan |
+| [htlc-swap](htlc-swap/BRIEF.md) | Cross-chain swap with HTLC | Sofya Ohanyan, Anna Armenyan, Mariam Makaryan |
 | [crowdfunding](crowdfunding/BRIEF.md) | Crowdfunding with refunds | |
-| [tornado-without-zk](tornado-without-zk/BRIEF.md) | Tornado Cash without zero-knowledge | |
+| [tornado-without-zk](tornado-without-zk/BRIEF.md) | Tornado Cash without zero-knowledge | Elen Terteryan, Dayana Kocharyan, Mane Avalyan |
