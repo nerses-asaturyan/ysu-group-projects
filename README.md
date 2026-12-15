@@ -8,7 +8,7 @@ Read [RULES.md](RULES.md) first.
 
 | Folder | Topic | Team |
 |---|---|---|
-| [uniswap-v1](uniswap-v1/BRIEF.md) | Uniswap V1 | |
+| [uniswap-v1](uniswap-v1/BRIEF.md) | Uniswap V1 | Karush Edoyan, Emma Sargsyan |
 | [multisig-wallet](multisig-wallet/BRIEF.md) | Multisig wallet | Anahit Mamijanyan, Julieta Tarkhanyan, Emma Danielyan |
 | [htlc-swap](htlc-swap/BRIEF.md) | Cross-chain swap with HTLC | Sofya Ohanyan, Anna Armenyan, Mariam Makaryan |
 | [crowdfunding](crowdfunding/BRIEF.md) | Crowdfunding with refunds | |
