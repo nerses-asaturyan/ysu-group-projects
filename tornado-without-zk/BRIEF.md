@@ -21,10 +21,6 @@ Build the pool without the zero-knowledge part, to see exactly what zero-knowled
 - Events for every deposit and withdrawal.
 - The page: make a note and deposit; paste a note and a recipient and withdraw; show the pool's deposits.
 
-## Extra for a team of 4
-
-A relayer: someone else sends the withdrawal for you and takes a small fee, so your new address needs no ETH for gas. The relayer must not be able to change the recipient or the fee.
-
 ## Questions you must be able to answer
 
 These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.

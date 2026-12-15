@@ -13,3 +13,4 @@ Read [RULES.md](RULES.md) first.
 | [htlc-swap](htlc-swap/BRIEF.md) | Cross-chain swap with HTLC | Sofya Ohanyan, Anna Armenyan, Mariam Makaryan |
 | [crowdfunding](crowdfunding/BRIEF.md) | Crowdfunding with refunds | |
 | [tornado-without-zk](tornado-without-zk/BRIEF.md) | Tornado Cash without zero-knowledge | Elen Terteryan, Dayana Kocharyan, Mane Avalyan |
+| [sealed-bid-auction](sealed-bid-auction/BRIEF.md) | Sealed-bid auction | |

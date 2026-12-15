@@ -2,7 +2,7 @@
 
 ## In short
 
-- You work in teams of 3. One team has 4 people. You choose your own team.
+- You work in teams of 2 or 3. You choose your own team.
 - Each team builds a small version of a famous protocol on a test network, uses it for real, and explains it.
 - The presentations are on **Friday 15 January 2027**, in class.
 - This project is your final mark: **9 points**.
@@ -70,7 +70,7 @@ Fill in every part of the `README.md` in your folder:
 | Your answers | 3 | each student | your answers on 15 January to questions about any part of the project, not only the ones in your brief |
 | Your own work | 1 | each student | your line in "Who did what", and your own commits in your team's folder if you write code |
 
-- The team of 4 also builds the "Extra for a team of 4" in its brief. Without it, the working product gets at most 2 points.
+- A team of 2 builds the same "Must have" list as a team of 3 and is marked the same way.
 - Each project is marked against the list in its own brief, not against the other topics.
 
 ## Rules

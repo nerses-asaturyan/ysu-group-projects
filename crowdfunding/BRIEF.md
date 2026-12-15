@@ -20,10 +20,6 @@ Build a crowdfunding contract that protects the people who give money.
 - Refunds are claimed by each backer. The contract never sends refunds to everyone in a loop.
 - The page: a list of campaigns with progress bars, and buttons to back, vote, and claim a refund.
 
-## Extra for a team of 4
-
-A supporter badge: every backer who gives at least a set amount gets an NFT for that campaign.
-
 ## Questions you must be able to answer
 
 These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.

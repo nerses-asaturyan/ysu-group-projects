@@ -23,10 +23,6 @@ Build your own multisig wallet and use it next to a real Safe.
 - An event for every step, so the page and Etherscan show the full history.
 - The page: the list of proposals with their status, buttons to approve, take back and execute, and for each proposal what it will really do, in plain words: who gets what, and which function it calls.
 
-## Extra for a team of 4
-
-Owners can be added or removed and the threshold changed, but only by a proposal that the wallet itself approves and executes.
-
 ## Questions you must be able to answer
 
 These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.

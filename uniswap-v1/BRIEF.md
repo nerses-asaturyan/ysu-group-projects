@@ -22,10 +22,6 @@ Rebuild one V1 pool in Solidity, for ETH and your own test token.
 
 The real V1 also had a factory and token-to-token swaps through ETH. You do not need them.
 
-## Extra for a team of 4
-
-A factory contract that creates one pool for any token, as the real V1 did.
-
 ## Questions you must be able to answer
 
 These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.

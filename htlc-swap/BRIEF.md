@@ -19,10 +19,6 @@ Build an HTLC and use it for real swaps between two test networks: Sepolia and B
 - One full swap done for real: both locks and both claims, with links in README.
 - One swap that ends with both sides taking their money back, with links in README.
 
-## Extra for a team of 4
-
-An offer board: one user posts "I give X tokens on Sepolia for Y tokens on Base Sepolia", another user accepts it, and the page guides both of them through the swap step by step.
-
 ## Questions you must be able to answer
 
 These are only examples. On 15 January you will also get other questions, about any part of your project, the code included.
